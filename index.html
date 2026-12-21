@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mercearia do Seu Zé · estudo de caso de presença digital</title>
+  <meta name="description" content="Estudo de caso: uma mercearia de 40 anos no Centro de Curitiba que os jovens do bairro não viam. O site responde onde fica, que horas abre e como falar com o Seu Zé, sem custo de hospedagem.">
+  <meta name="theme-color" content="#efe6d6">
+  <link rel="canonical" href="https://mmarcatoricardo.github.io/mercearia-seu-ze/">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="pt_BR">
+  <meta property="og:site_name" content="Mercearia do Seu Zé">
+  <meta property="og:title" content="Mercearia do Seu Zé · estudo de caso">
+  <meta property="og:description" content="A mercearia estava a dois passos do Calçadão da XV, mas não existia no celular de quem passava. Estudo de caso e site, em equipe.">
+  <meta property="og:url" content="https://mmarcatoricardo.github.io/mercearia-seu-ze/">
+  <meta property="og:image" content="https://mmarcatoricardo.github.io/mercearia-seu-ze/caso/og-image.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Fachada ilustrada da Mercearia do Seu Zé com pedestres olhando o celular no Calçadão">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="favicon.ico" sizes="any">
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png">
+  <link rel="preload" href="fontes/cormorant-garamond.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="fontes/manrope.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="fontes/fontes.css">
+  <link rel="stylesheet" href="caso/caso.css?v=1">
+</head>
+<body>
+
+  <a class="pular" href="#conteudo">Pular para o conteúdo</a>
+
+  <header class="topo" id="topo">
+    <a class="topo-marca" href="#calcada">
+      <span class="topo-nome">Seu Zé</span>
+      <span class="topo-sub">estudo de caso</span>
+    </a>
+    <nav class="topo-nav" id="topo-nav" aria-label="Seções">
+      <a href="#calcada">A calçada</a>
+      <a href="#pedido">O pedido</a>
+      <a href="#celular">No celular</a>
+      <a href="#conta">A conta</a>
+      <a href="#equipe">Quem fez</a>
+    </nav>
+    <a class="topo-cta" href="mercearia/">Abrir o site <span aria-hidden="true">→</span></a>
+    <button class="topo-menu" id="topo-menu" type="button" aria-expanded="false" aria-controls="topo-nav" aria-label="Abrir as seções">
+      <span></span><span></span>
+    </button>
+  </header>
+
+  <main id="conteudo">
+
+    <!-- ===== 1. A CALÇADA ===== -->
+    <section class="calcada" id="calcada" aria-labelledby="calcada-titulo">
+      <div class="calcada-texto">
+        <p class="selo">Estudo de caso · Design Profissional · 2026</p>
+        <h1 id="calcada-titulo">A mercearia ficava a dois passos do Calçadão. <em>Ninguém via.</em></h1>
+        <p class="calcada-lead">
+          Quarenta anos de balcão no Centro de Curitiba, café moído na hora e queijo da colônia.
+          Os jovens do bairro passavam pela porta olhando o celular, e no celular a mercearia não existia.
+        </p>
+
+        <div class="chave" role="group" aria-labelledby="chave-rotulo">
+          <span class="chave-rotulo" id="chave-rotulo">Mercearia no Google</span>
+          <button class="chave-botao" id="chave" type="button" role="switch" aria-checked="false">
+            <span class="chave-trilho" aria-hidden="true"><span class="chave-pino"></span></span>
+            <span class="chave-estado">Desligada</span>
+          </button>
+        </div>
+        <p class="placar" aria-live="polite">
+          <span><strong id="n-passaram">0</strong> passaram direto</span>
+          <span><strong id="n-entraram">0</strong> entraram</span>
+        </p>
+      </div>
+
+      <figure class="cena">
+        <canvas id="cena-calcada" role="img" aria-label="Ilustração da fachada da Mercearia do Seu Zé no Centro de Curitiba. Pedestres passam pela calçada de petit-pavé olhando o celular. Com a mercearia no Google, o celular deles mostra a loja e alguns entram."></canvas>
+        <figcaption>Calçada de petit-pavé com o desenho do pinhão, como a do Centro de Curitiba. Ligue a chave e acompanhe os pedestres.</figcaption>
+      </figure>
+    </section>
+
+    <!-- ===== 2. O PEDIDO ===== -->
+    <section class="pedido" id="pedido" aria-labelledby="pedido-titulo">
+      <div class="pedido-texto">
+        <p class="sobretitulo">O pedido</p>
+        <h2 id="pedido-titulo">O avô não queria internet. O neto não queria ver a loja parar.</h2>
+        <p>
+          A clientela fiel do Seu Zé envelheceu junto com o bairro. Enquanto isso, o Centro se encheu de
+          universitários e de gente nova nos apartamentos, que procura tudo no Google Maps antes de sair de casa.
+        </p>
+        <p>
+          O Lucas, neto de 19 anos, convenceu o avô nos almoços de domingo. O Seu Zé topou com duas condições,
+          e a página tinha uma missão clara: <strong>levar o cliente até o balcão</strong>, não virar loja virtual.
+        </p>
+        <p class="nota-enunciado">O caso foi proposto pelo Prof. Sedenilso Antonio Machado. A mercearia, o endereço exato e os contatos são fictícios.</p>
+      </div>
+
+      <div class="caderno" aria-label="Página do caderninho com o pedido">
+        <div class="caderno-folha">
+          <p class="caderno-data">14 / set.</p>
+          <p class="caderno-titulo">Pedido do Seu Zé</p>
+          <p class="caderno-fala">“Quem quer comprar, vem até a loja.”</p>
+          <p class="caderno-linha">Condições do avô:</p>
+          <ul class="caderno-lista">
+            <li><a href="#conta">não pode custar uma fortuna</a> <span class="caderno-seta">→ deu R$ 0,00 por mês</span></li>
+            <li><a href="#equipe">gente séria, com currículo</a> <span class="caderno-seta">→ está no README</span></li>
+          </ul>
+          <p class="caderno-linha">O que não pode faltar na tela (Lucas):</p>
+          <ol class="caderno-lista caderno-checks">
+            <li><a href="#celular" data-aba="onde">endereço, com o mapa</a></li>
+            <li><a href="#celular" data-aba="horas">horário da semana e do sábado</a></li>
+            <li><a href="#celular" data-aba="fala">WhatsApp, telefone e as promoções</a></li>
+          </ol>
+          <p class="caderno-rodape">As promoções, quem troca toda semana é o Lucas.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== 3. NO CELULAR ===== -->
+    <section class="celular" id="celular" aria-labelledby="celular-titulo">
+      <div class="celular-texto">
+        <p class="sobretitulo">No celular</p>
+        <h2 id="celular-titulo">Três perguntas antes de sair de casa.</h2>
+        <p>
+          Quem vai à mercearia quer saber onde fica, se está aberta agora e como falar com alguém.
+          O site responde as três no celular, onde o público dele vive. Escolha uma pergunta e veja onde ela foi parar.
+        </p>
+        <div class="perguntas" role="tablist" aria-label="Perguntas do cliente">
+          <button role="tab" id="aba-onde" aria-controls="tela-celular" aria-selected="true" data-aba="onde">Onde fica?</button>
+          <button role="tab" id="aba-horas" aria-controls="tela-celular" aria-selected="false" data-aba="horas">Está aberta agora?</button>
+          <button role="tab" id="aba-fala" aria-controls="tela-celular" aria-selected="false" data-aba="fala">Como falo com eles?</button>
+          <button role="tab" id="aba-promo" aria-controls="tela-celular" aria-selected="false" data-aba="promo">O que tem de bom?</button>
+        </div>
+        <p class="resposta" id="resposta" aria-live="polite"></p>
+      </div>
+
+      <div class="aparelho">
+        <div class="aparelho-tela" id="tela-celular" role="tabpanel" aria-labelledby="aba-onde">
+          <img id="tela-img" src="caso/telas/celular-inteiro.webp?v=2" alt="Página inicial do site da mercearia no celular, do topo ao rodapé" width="390" height="6784" loading="lazy" decoding="async">
+          <span class="marca-caneta" id="marca-caneta" aria-hidden="true"></span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== 4. A CONTA ===== -->
+    <section class="conta" id="conta" aria-labelledby="conta-titulo">
+      <div class="conta-texto">
+        <p class="sobretitulo">A conta</p>
+        <h2 id="conta-titulo">“Não pode custar uma fortuna.” Não custou.</h2>
+        <p>
+          Cada decisão técnica passou pela condição do Seu Zé. Sem servidor, sem banco de dados e sem
+          sistema de pedidos: o que o cliente precisa cabe em páginas estáticas, e o pedido vira conversa no WhatsApp.
+        </p>
+        <p>Algumas coisas que parecem de sistema rodam no próprio celular de quem visita:</p>
+        <ul class="conta-provas">
+          <li>o selo “Aberto · fecha às 19h” é calculado pelo relógio do aparelho;</li>
+          <li>a busca e o filtro do catálogo de 24 produtos funcionam sem servidor;</li>
+          <li>a linha do dia de hoje fica destacada na tabela de horário.</li>
+        </ul>
+      </div>
+
+      <div class="cupom-moldura">
+        <div class="cupom" id="cupom">
+          <p class="cupom-cab">MERCEARIA DO SEU ZÉ<br>desde 1983 · Centro · Curitiba</p>
+          <p class="cupom-cab">CUPOM SEM VALOR FISCAL</p>
+          <p class="cupom-tracos" aria-hidden="true"></p>
+          <table>
+            <caption class="visually-hidden">Decisões técnicas e quanto custam por mês</caption>
+            <thead>
+              <tr><th scope="col">Item</th><th scope="col">R$/mês</th></tr>
+            </thead>
+            <tbody>
+              <tr><td>Hospedagem<small>GitHub Pages</small></td><td>0,00</td></tr>
+              <tr><td>Servidor e banco de dados<small>não precisa: o site é estático</small></td><td>0,00</td></tr>
+              <tr><td>Sistema de pedidos<small>WhatsApp com mensagem pronta</small></td><td>0,00</td></tr>
+              <tr><td>Framework e build<small>HTML, CSS e JavaScript puros</small></td><td>0,00</td></tr>
+              <tr><td>“Aberto agora”<small>calculado no celular do cliente</small></td><td>0,00</td></tr>
+              <tr><td>Promoções da semana<small>o Lucas troca uma lista no HTML</small></td><td>0,00</td></tr>
+            </tbody>
+            <tfoot>
+              <tr><th scope="row">TOTAL</th><td>0,00</td></tr>
+            </tfoot>
+          </table>
+          <p class="cupom-tracos" aria-hidden="true"></p>
+          <p class="cupom-obs">Opcional: domínio .com.br, cerca de R$ 40 por ano.</p>
+          <p class="cupom-pe">Obrigado pela preferência.<br>Volte sempre!</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== 5. QUEM FEZ ===== -->
+    <section class="equipe" id="equipe" aria-labelledby="equipe-titulo">
+      <div class="equipe-cab">
+        <p class="sobretitulo">Quem fez</p>
+        <h2 id="equipe-titulo">O Seu Zé pediu currículo. A equipe mandou três fichas.</h2>
+        <p>
+          A exigência do caso era provar seriedade: cada integrante tem mini-currículo no
+          <a href="https://github.com/MMarcatoRicardo/mercearia-seu-ze#equipe-e-mini-currículos">README</a>.
+          O trabalho foi dividido por arquivo, cada um na sua branch, e tudo entrou por pull request num dia só.
+        </p>
+      </div>
+
+      <div class="fichario">
+        <article class="ficha">
+          <img src="https://github.com/Dev-daniel-01.png?size=120" alt="" width="60" height="60" loading="lazy">
+          <h3>Daniel Ribeiro da Costa</h3>
+          <p class="ficha-papel">Estrutura da página principal</p>
+          <dl>
+            <dt>Entregou</dt><dd>o <code>index.html</code> semântico (PR #1)</dd>
+            <dt>Revisou</dt><dd>os estilos e scripts do Lucas (PR #2)</dd>
+          </dl>
+          <a href="https://github.com/Dev-daniel-01">github.com/Dev-daniel-01</a>
+        </article>
+        <article class="ficha">
+          <img src="https://github.com/Lucasmkz.png?size=120" alt="" width="60" height="60" loading="lazy">
+          <h3>Lucas Markovicz Costa</h3>
+          <p class="ficha-papel">Visual e interação</p>
+          <dl>
+            <dt>Entregou</dt><dd>o CSS responsivo e o JavaScript: aberto/fechado, menu e filtro do catálogo (PR #2)</dd>
+            <dt>Revisou</dt><dd>as páginas e a documentação (PR #3)</dd>
+          </dl>
+          <a href="https://github.com/Lucasmkz">github.com/Lucasmkz</a>
+        </article>
+        <article class="ficha">
+          <img src="https://github.com/MMarcatoRicardo.png?size=120" alt="" width="60" height="60" loading="lazy">
+          <h3>Ricardo Medeiros Marcato</h3>
+          <p class="ficha-papel">Repositório, páginas e documentação</p>
+          <dl>
+            <dt>Entregou</dt><dd>catálogo, história, README, guia de design e imagens (PRs #3 e #4)</dd>
+            <dt>Depois</dt><dd>este estudo de caso e o acabamento para o portfólio</dd>
+          </dl>
+          <a href="https://github.com/MMarcatoRicardo">github.com/MMarcatoRicardo</a>
+        </article>
+      </div>
+
+      <ol class="trilho" aria-label="Pull requests do projeto, em 14 de setembro de 2026">
+        <li><span class="trilho-n">#1</span> estrutura da página <span class="trilho-quem">Daniel</span></li>
+        <li><span class="trilho-n">#2</span> estilos e scripts <span class="trilho-quem">Lucas</span></li>
+        <li><span class="trilho-n">#3</span> páginas e docs <span class="trilho-quem">Ricardo</span></li>
+        <li><span class="trilho-n">#4</span> imagens <span class="trilho-quem">Ricardo</span></li>
+      </ol>
+    </section>
+
+    <!-- ===== 6. ENTRADA DA LOJA ===== -->
+    <section class="entrada" aria-labelledby="entrada-titulo">
+      <p class="sobretitulo">O site</p>
+      <h2 id="entrada-titulo">Pode entrar, a porta está aberta.</h2>
+      <p>Página inicial com as três respostas, catálogo com busca e a história da mercearia.</p>
+      <div class="entrada-acoes">
+        <a class="botao" href="mercearia/">Abrir o site da mercearia</a>
+        <a class="botao botao-linha" href="mercearia/produtos.html">Ir direto ao catálogo</a>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="rodape">
+    <p>
+      Projeto em equipe da disciplina <strong>Design Profissional</strong>, Prof. Sedenilso Antonio Machado,
+      Engenharia de Software, Universidade Positivo, 2º período, setembro de 2026.
+    </p>
+    <p>
+      <a href="https://github.com/MMarcatoRicardo/mercearia-seu-ze">Código no GitHub</a> ·
+      <a href="https://github.com/MMarcatoRicardo">Outros projetos</a> ·
+      Fotos com crédito no <a href="https://github.com/MMarcatoRicardo/mercearia-seu-ze#créditos">README</a>
+    </p>
+  </footer>
+
+  <script src="caso/calcada.js?v=3" defer></script>
+  <script src="caso/telas/alvos.js?v=1" defer></script>
+  <script src="caso/caso.js?v=1" defer></script>
+</body>
+</html>
