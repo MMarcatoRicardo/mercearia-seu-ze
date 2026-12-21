@@ -1,6 +1,6 @@
 # Sistema visual — Mercearia do Seu Zé
 
-Referência técnica do que está implementado em `css/style.css`, `js/script.js` e nas páginas. Use este arquivo para manter consistência ao criar novas seções ou páginas.
+Referência técnica do que está implementado em `mercearia/css/style.css`, `mercearia/js/script.js` e nas páginas da pasta `mercearia/`. Use este arquivo para manter consistência ao criar novas seções ou páginas.
 
 ---
 
@@ -21,9 +21,9 @@ Referência técnica do que está implementado em `css/style.css`, `js/script.js
 | `--gutter` | `clamp(1.25rem, 5vw, 4.5rem)` | Margem lateral de todas as seções |
 | `--ease` | `cubic-bezier(0.22, 1, 0.36, 1)` | Easing padrão de todas as transições |
 
-Fontes carregadas do Google Fonts no `<head>` de cada página:
+Fontes servidas pelo próprio site (recorte latino, arquivos variáveis) em `fontes/`, carregadas no `<head>` de cada página com preload das duas principais:
 ```html
-<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Manrope:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../fontes/fontes.css">
 ```
 
 ---
@@ -104,7 +104,7 @@ Fontes carregadas do Google Fonts no `<head>` de cada página:
 
 ---
 
-## JavaScript (`js/script.js`)
+## JavaScript (`mercearia/js/script.js`)
 
 | Função | O que faz |
 |---|---|
@@ -131,19 +131,21 @@ Para alterar o horário de funcionamento, edite o objeto `HORARIOS` no topo do a
 
 ---
 
-## Imagens (`assets/img/`)
+## Imagens (`mercearia/assets/img/`)
 
 | Arquivo | Uso | Tamanho |
 |---|---|---|
-| `hero.jpg` | Hero da home (interior do empório) | 1600×1200 |
-| `caixotes.jpg` | Seção história (home) e figura em sobre.html | 1400 |
-| `natureza-morta.jpg` | Fundo da citação; hero de sobre.html | 1600 |
-| `fachada.jpg` | Seção Visite | 1400 |
-| `padaria.jpg` | Hero do catálogo; produtos de padaria | 1200 |
-| `cafe`, `queijo`, `salame`, `pao`, `mel`, `temperos`, `cuca`, `vinho`, `tomates`, `legumes`, `sacola` | Grade de produtos | 1000 |
-| `logo.svg` | Favicon | — |
+| `hero.webp` (+ `hero-800.webp` no celular) | Hero da home (balcão de armazém antigo) | 1600×1200 |
+| `caixotes.webp` | Seção história (home) e figura em sobre.html | 1400 |
+| `natureza-morta.webp` | Fundo da citação; hero de sobre.html | 1400 |
+| `fachada.webp` | Seção Visite | 1400 |
+| `padaria.webp` | Hero do catálogo | 1200 |
+| um arquivo por produto (`queijo`, `cuca`, `ovos`, `erva-mate`…) | Grade de produtos: cada produto tem a própria foto | ~1000 |
+| `logo.svg` | Logo | — |
 
-Todas do Unsplash (licença livre), JPEG progressivo qualidade 78–80. Para trocar por fotos reais, mantenha o nome do arquivo e proporção aproximada.
+Fotos em WebP (qualidade 78). As originais da entrega vieram do Unsplash; as que não combinavam com o produto ou com a
+mercearia foram trocadas por fotos livres do Wikimedia Commons, com autor e licença no README. Para trocar por fotos reais,
+mantenha o nome do arquivo e a proporção aproximada.
 
 ---
 
