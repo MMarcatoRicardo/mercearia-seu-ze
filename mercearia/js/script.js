@@ -8,6 +8,7 @@
    6. Link ativo no menu
    7. Animação de entrada (reveal) ao rolar
    8. Busca e filtro do catálogo
+   9. Aviso de contato fictício
    ============================================================ */
 
 // Horário de funcionamento: dia da semana (0 = domingo) -> [abre, fecha]
@@ -185,6 +186,39 @@ function iniciarFiltroProdutos() {
   });
 }
 
+/* ---------- 9. Contato fictício (estudo de caso) ---------- */
+// O número, o e-mail e as redes do Seu Zé são inventados para o estudo de caso.
+// Em vez de abrir conversa com um número que pode ser de alguém de verdade, mostra um aviso.
+function iniciarContatoFicticio() {
+  const links = document.querySelectorAll("[data-ficticio]");
+  if (!links.length) return;
+
+  const aviso = document.createElement("dialog");
+  aviso.className = "aviso-ficticio";
+  aviso.setAttribute("aria-labelledby", "aviso-titulo");
+  aviso.innerHTML = `
+    <p class="kicker">Estudo de caso</p>
+    <h2 id="aviso-titulo">O Seu Zé ainda não atende por aqui.</h2>
+    <p>A mercearia, o WhatsApp, o telefone e as redes são fictícios: o site foi feito para a disciplina
+    de Design Profissional da Universidade Positivo. No site de verdade, este botão abriria a conversa
+    com uma mensagem pronta.</p>
+    <div class="aviso-acoes">
+      <a class="btn" href="../#pedido">Ver o estudo de caso</a>
+      <button type="button" class="btn btn-line" data-fechar>Continuar no site</button>
+    </div>`;
+  document.body.appendChild(aviso);
+  aviso.querySelector("[data-fechar]").addEventListener("click", () => aviso.close());
+  aviso.addEventListener("click", (e) => { if (e.target === aviso) aviso.close(); });
+
+  links.forEach((link) => {
+    link.addEventListener("click", (e) => {
+      e.preventDefault();
+      if (typeof aviso.showModal === "function") aviso.showModal();
+      else aviso.setAttribute("open", "");
+    });
+  });
+}
+
 /* ---------- Inicialização ---------- */
 document.addEventListener("DOMContentLoaded", () => {
   iniciarHeader();
@@ -195,5 +229,6 @@ document.addEventListener("DOMContentLoaded", () => {
   marcarLinkAtivo();
   iniciarReveal();
   iniciarFiltroProdutos();
+  iniciarContatoFicticio();
   setInterval(atualizarStatusLoja, 60 * 1000);
 });
